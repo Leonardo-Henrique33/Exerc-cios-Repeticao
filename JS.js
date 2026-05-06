@@ -1,11 +1,8 @@
-let contagem = ""; //Contagem sendo definida como uma string vazia pois vai apresentar o valor de i
+let contagem = "";
 
-//Definindo que este loop vai se repetir enquanto a condição apresentada for falsa.
+for (let i = 10; i <= 1; i = i - 1) {
 
-for (let i = 10; i >= 1; i = i - 1) {
-
-    contagem = `${contagem} ${i}`; // Utilizando crases para
+    contagem = `${contagem} ${i}`;
 
 }
-
 alert(contagem)
