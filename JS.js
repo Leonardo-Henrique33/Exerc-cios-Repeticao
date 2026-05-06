@@ -1,10 +1,17 @@
-let i = 1
-let soma = 0
+let numero = Number(prompt("Insira o número desejado para mostrar a tabuada até o 10!"))
 
-while (i <= 10) { //Enquanto a variável i for menor que 10, esse código se repetirá.
+// Verifica se o valor digitado é um número válido
+if (isNaN(numero)) {
 
-    soma = soma + i
-    alert(soma)
-    i++ // i++ é uma das formas possíveis de simplificar a forma de escrever i = i + 1
+    alert("Por favor, digite um número válido.");
+} else {
+    alert(`Vamos para tabuada do ${numero}`);
 
+    // Repetindo a multiplicação 10 vezes (utilizando for justamente por ser uma quantidade definida de repetições)
+    for (let i = 1; i <= 10; i++) {
+
+        let resultado = numero * i;
+
+        alert(`${numero} * ${i} = ${resultado}`);
+    }
 } 
